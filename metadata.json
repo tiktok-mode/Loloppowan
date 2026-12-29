@@ -1,0 +1,6 @@
+{
+  "name": "حرب الضوء",
+  "description": "لعبة تصويب ضوئي فردية بالواقع المعزز عبر الكاميرا الحقيقية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
